@@ -1,0 +1,29 @@
+body {
+  background-color: #dfedfa; /* pale blue */
+}
+.top-ribbon {
+    position: fixed;       
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #003566;
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    z-index: 1000;
+  }
+  .bottom-ribbon {
+    position: fixed;       /* stays at top when scrolling */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #003566;
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    z-index: 1000;
+  }
